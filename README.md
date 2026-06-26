@@ -1,8 +1,8 @@
-# Data Science Roadmap 🚀
+# Data Science Roadmap
 
 Repositorio profesional enfocado en el desarrollo integral de proyectos de Ciencia de Datos y Machine Learning, abarcando desde la ingeniería de software básica hasta el despliegue de modelos de Deep Learning en producción.
 
-## 📌 Estructura del Proyecto
+##  Estructura del Proyecto
 
 - `01-python-basico/`: Fundamentos de programación, estructuras de control y scripts iniciales.
 - `02-estadistica/`: Probabilidad, distribuciones y análisis estadístico.
@@ -14,7 +14,7 @@ Repositorio profesional enfocado en el desarrollo integral de proyectos de Cienc
 - `08-deep-learning/`: Redes neuronales y visión computacional.
 - `09-proyecto-final/`: Proyecto end-to-end con datos reales.
 
-## 🛠️ Stack Tecnológico
+##  Stack Tecnológico
 *(Se documentará de forma progresiva)*
 - Python
 - Git & GitHub
